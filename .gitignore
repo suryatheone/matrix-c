@@ -1,0 +1,6 @@
+# Build artifacts
+build/
+
+# Object files
+*.o
+src/*.o
