@@ -8,7 +8,7 @@ typedef struct {
   float **values;
 } Matrix;
 
-Matrix *createMatrix(int rows, int cols, float elemen, bool identity);
+Matrix *createMatrix(int rows, int cols, float fill_value, bool identity);
 Matrix *matrixAddition(Matrix *a, Matrix *b);
 Matrix *matrixSubtraction(Matrix *a, Matrix *b);
 Matrix *matrixMultiplication(Matrix *a, Matrix *b);
