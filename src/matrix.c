@@ -67,7 +67,8 @@ Matrix *matrixAddition(Matrix *a, Matrix *b) {
 
 Matrix *matrixSubtraction(Matrix *a, Matrix *b) {
   if (a->rows != b->rows || a->cols != b->cols) {
-    fprintf(stderr, "Error: The matrix sizes are not the same for subtraction.\n");
+    fprintf(stderr,
+            "Error: The matrix sizes are not the same for subtraction.\n");
     return NULL;
   }
 
@@ -86,7 +87,8 @@ Matrix *matrixSubtraction(Matrix *a, Matrix *b) {
 
 Matrix *matrixMultiplication(Matrix *a, Matrix *b) {
   if (!a || !b || a->cols != b->rows) {
-    fprintf(stderr, "Error: Matrix dimensions are not valid for multiplication (a->cols must equal b->rows).\n");
+    fprintf(stderr, "Error: Matrix dimensions are not valid for multiplication "
+                    "(a->cols must equal b->rows).\n");
     return NULL;
   }
 
@@ -107,7 +109,9 @@ Matrix *matrixMultiplication(Matrix *a, Matrix *b) {
 
 void transposeMatrix(Matrix *m) {
   if (!m || m->rows != m->cols) {
-    fprintf(stderr, "Error: In-place transpose is only supported for square matrices.\n");
+    fprintf(
+        stderr,
+        "Error: In-place transpose is only supported for square matrices.\n");
     return;
   }
 
@@ -136,7 +140,7 @@ void freeMatrix(Matrix *m) {
     return;
 
   if (m->values) {
-    free(m->values[0]); 
+    free(m->values[0]);
   }
 
   free(m->values);
